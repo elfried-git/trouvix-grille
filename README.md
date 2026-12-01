@@ -32,6 +32,23 @@ npm run dev
 
 Puis ouvrir : **http://localhost:9999**
 
+## Installer Trouvix sur mobile (PWA)
+
+Le site peut être installé depuis un navigateur compatible après son déploiement
+en HTTPS. Sur Android, ouvre le site dans Chrome puis choisis **Installer
+l’application** (ou **Ajouter à l’écran d’accueil**). Sur iPhone/iPad, ouvre-le
+dans Safari, touche **Partager**, puis **Sur l’écran d’accueil**.
+
+L’application installée utilise toujours les mêmes services en ligne : les
+salons, le chat vocal, les avis et les autres API nécessitent une connexion
+Internet. Le service worker met en cache les ressources statiques et la page
+d’accueil publique ; hors connexion, il peut afficher cette dernière si elle a
+déjà été chargée, sinon une page de reconnexion. Les parties locales en cours ne
+sont pas sauvegardées si le navigateur ferme l’onglet ou arrête l’application.
+
+Le microphone du chat vocal nécessite l’autorisation du navigateur et une
+connexion HTTPS en production.
+
 > ⚠️ **Important :** si seul `npm run dev` est lancé et que le game-service (3003)
 > ne tourne pas, la connexion au salon en ligne tourne en boucle. Il faut
 > toujours démarrer `npm run dev:game` **en premier**.

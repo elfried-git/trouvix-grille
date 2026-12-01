@@ -24,6 +24,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  applicationName: "Trouvix Grille",
   title: "Trouvix Grille",
   description:
     "Trouvix Grille : le jeu du carré. Place tes pions où tu veux dans la grille, forme un carré de 4 pions (2×2) pour marquer, 10 secondes par coup, pause à tout moment, de 2 à 6 joueurs, match à 5/10/15 rounds.",
@@ -41,7 +42,13 @@ export const metadata: Metadata = {
   authors: [{ name: "Trouvix" }],
   icons: {
     icon: "/trouvix-logo.svg",
-    apple: "/trouvix-logo.svg",
+    apple: "/icons/apple-touch-icon.png",
+  },
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: "Trouvix",
   },
   openGraph: {
     title: "Trouvix Grille",
@@ -65,6 +72,7 @@ export const viewport: Viewport = {
   maximumScale: 1,
   userScalable: false,
   viewportFit: "cover",
+  themeColor: "#100B10",
 };
 
 export default function RootLayout({
