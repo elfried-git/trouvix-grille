@@ -2,6 +2,9 @@
 
 Jeu de grille multijoueur (local + en ligne) — Next.js + Socket.IO.
 
+Le projet Vite indépendant est conservé dans `vite-app/` pour ne pas masquer
+le dossier `src/app/` utilisé par Next.js.
+
 ---
 
 ## Démarrage local (2 services)
